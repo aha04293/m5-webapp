@@ -5,7 +5,7 @@ RUN microdnf install -y python3 && microdnf clean all
 WORKDIR /opt/webapp
 
 # サイトのコンテンツをダウンロードする
-ADD https://raw.githubusercontent.com/aha04293/m5-asset/main/index.html /opt/webapp/www/index.html
+ADD https://github.com/aha04293/m5-asset/main/index.html /opt/webapp/www/index.html
 
 COPY start.sh /opt/webapp/start.sh
 
