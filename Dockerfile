@@ -7,9 +7,10 @@ WORKDIR /opt/webapp
 # サイトのコンテンツをダウンロードする
 ADD https://raw.githubusercontent.com/aha04293/m5-assets/refs/heads/main/index.html /opt/webapp/www/index.html
 
-RUN chmod 775 /opt/webapp/www/index.html
-
 COPY start.sh /opt/webapp/start.sh
+
+RUN chmod -R 0 /opt/webapp && chgrp -R g=u /opt/webapp
+USER 1001
 
 EXPOSE 8080
 CMD ["/bin/sh", "/opt/webapp/start.sh"]
