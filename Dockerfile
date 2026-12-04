@@ -9,7 +9,7 @@ ADD https://raw.githubusercontent.com/aha04293/m5-assets/refs/heads/main/index.h
 
 COPY start.sh /opt/webapp/start.sh
 
-RUN chmod -R 0 /opt/webapp && chgrp -R g=u /opt/webapp
+RUN chgrp -R 0 /opt/webapp && chmod -R g=u /opt/webapp
 USER 1001
 
 EXPOSE 8080
