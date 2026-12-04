@@ -4,10 +4,10 @@ RUN microdnf install -y python3 && microdnf clean all
 
 WORKDIR /opt/webapp
 
-RUN mkdir -p /opt/webapp/www && chmod 775 /opt/webapp/www/
-
 # サイトのコンテンツをダウンロードする
-ADD https://github.com/aha04293/m5-assets/blob/main/index.html /opt/webapp/www/index.html
+ADD https://raw.githubusercontent.com/aha04293/m5-assets/refs/heads/main/index.html /opt/webapp/www/index.html
+
+RUN chmod 775 /opt/webapp/www/index.html
 
 COPY start.sh /opt/webapp/start.sh
 
