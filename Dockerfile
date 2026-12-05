@@ -15,4 +15,3 @@ USER 1001
 EXPOSE 8080
 CMD ["/bin/sh", "/opt/webapp/start.sh"]
 
-LABEL version="2.0"
